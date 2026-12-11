@@ -1,0 +1,1 @@
+I promise tonever use my private key associated with real mony in plain text.
